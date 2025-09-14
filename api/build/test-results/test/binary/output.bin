@@ -1,0 +1,7 @@
+‡22:25:24.820 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching top 10 highest earning employee names
+€22:25:24.911 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching highest salary among employees
+u22:25:24.927 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Deleting employee with id: 1
+u22:25:24.944 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching employee with id: 1
+y22:25:24.960 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Creating employee with name: tim
+o22:25:24.976 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching all employees
+z22:25:24.987 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Searching employees by name: John

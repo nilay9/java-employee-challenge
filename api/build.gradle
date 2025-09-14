@@ -1,0 +1,17 @@
+plugins {
+    id 'project-conventions'
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-aop'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation("io.github.resilience4j:resilience4j-spring-boot2:2.3.0")
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+
+
+}
+
+springBoot {
+    mainClass = 'com.reliaquest.api.ApiApplication'
+}

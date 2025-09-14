@@ -1,0 +1,35 @@
+spring.application.name: employee-api
+server.port: 8111
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      mockEmployeeService:
+        registerHealthIndicator: true
+        slidingWindowSize: 5
+        minimumNumberOfCalls: 3
+        failureRateThreshold: 50
+        waitDurationInOpenState: 60s
+
+  retry:
+    instances:
+      mockEmployeeService:
+        maxAttempts: 3
+        waitDuration: 2s
+        retryExceptions:
+          - org.springframework.web.client.HttpServerErrorException
+          - java.io.IOException
+
+  ratelimiter:
+    instances:
+      mockEmployeeService:
+        limitForPeriod: 10
+        limitRefreshPeriod: 1s
+        timeoutDuration: 500ms
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

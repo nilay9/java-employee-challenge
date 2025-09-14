@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reliaquest.api.controller.EmployeeControllerImplTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-09-14T16:55:22" hostname="Ranjeets-MacBook-Air.local" time="2.15">
+  <properties/>
+  <testcase name="testGetTopTenHighestEarningEmployeeNames()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="2.058"/>
+  <testcase name="testGetHighestSalaryOfEmployees()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="0.011"/>
+  <testcase name="testDeleteEmployeeById()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="0.018"/>
+  <testcase name="testGetEmployeeById()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="0.009"/>
+  <testcase name="testCreateEmployee()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="0.017"/>
+  <testcase name="testGetAllEmployees()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="0.007"/>
+  <testcase name="testGetEmployeesByNameSearch()" classname="com.reliaquest.api.controller.EmployeeControllerImplTest" time="0.008"/>
+  <system-out><![CDATA[22:25:24.820 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching top 10 highest earning employee names
+22:25:24.911 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching highest salary among employees
+22:25:24.927 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Deleting employee with id: 1
+22:25:24.944 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching employee with id: 1
+22:25:24.960 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Creating employee with name: tim
+22:25:24.976 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Fetching all employees
+22:25:24.987 [Test worker] INFO com.reliaquest.api.controller.EmployeeControllerImpl -- Searching employees by name: John
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
